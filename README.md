@@ -15,7 +15,7 @@ A lawyer uploads the case documents: the development agreement, annexes, the han
 Reading a 25-page notarial agreement and preparing a demand letter takes a lawyer hours. With DORA, the lawyer reviews and confirms a prepared draft instead. The system never gives legal advice: the lawyer decides and signs.
 
 > **Live demo:** available on request. The hosted version uses invitation links with a usage limit.
-> Ask via my GitHub profile: [github.com/mTylewski](https://github.com/mTylewski)
+> Contact: [LinkedIn](https://www.linkedin.com/in/michałtylewski) · hfs.apps.studio@gmail.com
 
 ---
 
